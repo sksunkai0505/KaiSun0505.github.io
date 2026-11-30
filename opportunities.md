@@ -40,7 +40,7 @@ Current Students
 
 <div class="student-profile">
   <img class="student-profile__photo--cropped" src="../images/wanqing-chen.jpg" alt="Wanqing Chen" width="160" height="160" loading="lazy" style="object-position: center 30%; padding-inline: min(6px, 1.125%); background-color: #ddd6cb">
-  <p>
+  <p> 
     <strong>Wanqing Chen</strong>, Ph.D. student, Information Systems, Fall 2025-present<br>
     &nbsp;&nbsp;&nbsp;&nbsp;• <strong>Ph.D. Student Poster Award</strong> at CoEIT Research Day 2026.<br>
     &nbsp;&nbsp;&nbsp;&nbsp;• <strong>IS Department Travel Award</strong> for attending and presenting at 2025 ICDM.
