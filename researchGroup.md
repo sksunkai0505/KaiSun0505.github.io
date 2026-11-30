@@ -2,7 +2,9 @@
 
 title: "Research Group"
 
-permalink: /opportunity/
+permalink: /researchGroup/
+redirect_from:
+  - /opportunity/
 
 author_profile: true
 

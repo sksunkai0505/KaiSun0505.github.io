@@ -30,7 +30,7 @@ I received Ph.D. and M.S. in Mechanical and Aerospace Engineering with a focus o
 I received a B.E. in Automotive Engineering from Hefei University of Technology in 2013.
 
 Our group is actively looking for <span style="color:red">**self-motivated**</span> undergraduate, master, Ph.D. and visiting students. If you are interested, please email your <span style="color:red">**CV**</span> and <span style="color:red">**official/unofficial transcripts of all post-secondary schools**</span> to <ins>ksun1@umbc.edu</ins>.
-For more details, please see the <a href="https://sksunkai0505.github.io/KaiSun0505.github.io//opportunity/">Research Group</a> page.
+For more details, please see the <a href="./researchGroup/">Research Group</a> page.
 
 Latest News
 -------
