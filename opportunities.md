@@ -39,7 +39,7 @@ Current Students
 </div>
 
 <div class="student-profile">
-  <img src="../images/profile.png" alt="" width="160" height="160" loading="lazy">
+  <img class="student-profile__photo--cropped" src="../images/wanqing-chen.jpg" alt="Wanqing Chen" width="160" height="160" loading="lazy" style="object-position: center 30%">
   <p>
     <strong>Wanqing Chen</strong>, Ph.D. student, Information Systems, Fall 2025-present<br>
     &nbsp;&nbsp;&nbsp;&nbsp;• <strong>Ph.D. Student Poster Award</strong> at CoEIT Research Day 2026.<br>
