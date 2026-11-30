@@ -54,7 +54,7 @@ Current Students
 **Undergraduate Students**
 
 <div class="student-profile">
-  <img src="../images/profile.png" alt="" width="160" height="160" loading="lazy">
+  <img class="student-profile__photo--cropped" src="../images/patrina-pun.jpg" alt="Patrina Pun" width="160" height="160" loading="lazy" style="object-position: center 72%">
   <p>
     <strong>Patrina Pun</strong>, BS student, Information Systems, Summer 2025-present<br>
     &nbsp;&nbsp;&nbsp;&nbsp;• Recipient of the <strong>CRA-WP Distributed Research Experiences for Undergraduates (DREU)</strong>, Summer 2026.<br>
