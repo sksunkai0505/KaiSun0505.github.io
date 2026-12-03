@@ -52,11 +52,22 @@ development based on Aras Innovator) with visual analytics tools.
 Professional Services
 -----
 
-**Journal Review**\
-• *Journal of Nursing Management* 
-• *Health Care Management Science* 
+**Journal Review**
 
-[//]: # (• *European Journal of Operational Research* • *INFORMS Journal on Computing*)
+**Reviewer**
+
+- *International Journal of Nursing Studies*
+- *Expert Systems with Applications*
+- *ACM Transactions on Internet Technology*
+- *IEEE Transactions on Services Computing*
+- *Journal of Nursing Management*
+- *Health Care Management Science*
+
+**Ad hoc reviewer**
+
+- *Omega*
+- *European Journal of Operational Research*
+- *INFORMS Journal on Computing*
 
 **Professional Memberships and Services**\
 Member, Production and Operations Management Society (POMS) \
