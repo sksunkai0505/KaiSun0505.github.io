@@ -73,4 +73,5 @@ Professional Services
 Member, Production and Operations Management Society (POMS) \
 Member, The Institute for Operations Research and the Management Sciences (INFORMS) \
 Member, INFORMS Health Applications Society \
+Local Chair, ACM Conference on Trustworthy and Responsible AI and Computing Systems ([ACM TRUST 2027](https://eigtrust.acm.org/trust2027/organizing-committee/)) \
 Session Chair, Data-driven Decision Making in Healthcare, INFORMS Annual Meeting 2023
