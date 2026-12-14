@@ -10,6 +10,7 @@ author_profile: true
 
 
 {% include base_path %}
+- **Xinyue Li**, our Ph.D. student will present a **regular paper** titled, *A Caregiver-Centered Knowledge Graph for Clinician Well-being Risk Assessment* at the 2026 IEEE International Conference on Big Data (IEEE BigData 2026). (**ICORE Ranking B**)
 - We are pleased to welcome **Xinyue Li**, a new Ph.D. student, to our group. Welcome, Xinyue!
 - Both Ph.D. students, **Pavan Raj Ravi** and **Wanqing Chen**, from our group won the **Ph.D. Student Poster Awards** at CoEIT Research Day 2026, for their works, *A Ground-Truth Structural Causal Simulator for Nursing Wellbeing Analytics* and *Predict-Then-Optimize for Large-Scale Anesthesiologist Scheduling with LLM-Enhanced Availability Prediction*, respectively. 
 Congratulations to Raj and Wanqing!
