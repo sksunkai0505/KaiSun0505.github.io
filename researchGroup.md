@@ -37,7 +37,10 @@ Current Students
 
 <div class="student-profile">
   <img class="student-profile__photo--cropped" src="../images/xinyue-li.jpg" alt="Xinyue Li" width="160" height="160" loading="lazy" style="object-position: center 72%">
-  <p><strong>Xinyue Li</strong>, Ph.D. student, Information Systems, March 2026-present</p>
+  <p>
+    <strong>Xinyue Li</strong>, Ph.D. student, Information Systems, March 2026-present<br>
+        • <strong>GSA Travel Award</strong> for attending and presenting at 2026 IEEE BigData.
+  </p>
 </div>
 
 <div class="student-profile">
