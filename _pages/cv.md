@@ -70,8 +70,9 @@ Professional Services
 - *INFORMS Journal on Computing*
 
 **Professional Memberships and Services**\
-Member, Production and Operations Management Society (POMS) \
+Local Chair, ACM Conference on Trustworthy and Responsible AI and Computing Systems ([ACM TRUST 2027](https://eigtrust.acm.org/trust2027/organizing-committee/)) \
+Member,  Institute of Electrical and Electronics Engineers (IEEE) \
 Member, The Institute for Operations Research and the Management Sciences (INFORMS) \
 Member, INFORMS Health Applications Society \
-Local Chair, ACM Conference on Trustworthy and Responsible AI and Computing Systems ([ACM TRUST 2027](https://eigtrust.acm.org/trust2027/organizing-committee/)) \
-Session Chair, Data-driven Decision Making in Healthcare, INFORMS Annual Meeting 2023
+Session Chair, Data-Driven Decision Making in Healthcare, INFORMS Annual Meeting 2023 \
+Member, Production and Operations Management Society (POMS)
